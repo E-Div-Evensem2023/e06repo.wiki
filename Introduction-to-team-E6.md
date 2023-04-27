@@ -5,7 +5,8 @@ Mentor : Prof.Vijay Rayar
 |SI.No|Name|Photo|Hobbies|Adress|Contact No.|
 |------|------|-----|-----|-----|-----|
 |01|Sakshi Sonoli|<img src="https://github.com/E-Div-Evensem2023/e06repo/blob/main/mee.jpg" height=300px\>|Dancing and listening to music|Bazar Peth Khanapur(tq),belgaum(dist.)|7204735407|
-|02|Prajwal Kesargoppa|<img scr="
+|02|Prajwal Kesargoppa|<img scr="https://github.com/E-Div-Evensem2023/e06repo/blob/main/IMG-20230427-WA0003.jpg" height=300px\>
+
 |03|Rohan Savasuddi|<img src="" height=300px\>
 |04|
 
